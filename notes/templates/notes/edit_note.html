@@ -1,0 +1,8 @@
+<h1>Edit Note</h1>
+<form method="POST">
+    {% csrf_token %}
+    <input type="text" name="title" value="{{ note.title }}" required><br>
+    <textarea name="content" required>{{ note.content }}</textarea><br>
+    <button type="submit">Update</button>
+</form>
+<a href="{% url 'home' %}">Back</a>
